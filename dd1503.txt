@@ -1,0 +1,155 @@
+at15033ba3 db LifeAct
+at15033ba8 db
+at15033bb0 db :0944
+at15033bbb db ah 15033
+at15033bc7 db l STRK
+at15033bd4 db ich bin px1
+at15033bff db let px1=ii1
+at15033c17 db ich sitze in der RingBahn
+at15033ee0 db in einer bz
+at15033ee6 db fick
+at15033eee db fickkarnickek
+at15033ef2 db fickkarnickel
+at15033efa db fickkarnikki
+at15033f00 db fickkarnikkimel
+at15033f3d db week
+at15033f40 db werk
+at15033f45 db werk und
+at15033f49 db werk und kanal
+at15033f4e db Algo
+at15033f53 db AlgoMedia
+at15033f69 db UN
+at15033f6d db UNCER
+at15033f71 db UNCERTAIN
+at15033f74 db UNCERTAINTY
+at15033fc6 db ener
+at15033fca db enerGas
+at15033fcf db stork
+at15033fd4 db storkHeil
+at15033fdb db bi
+at15033fe0 db biCase
+at15033ff2 db dro
+at15033ff7 db droCase
+at15034001 db droMe
+at15034004 db droMeDar
+at1503402a db cat dd1503.txt
+at1503404a db sn 74944c28303e482b03c846e8cb49caf613e61c35ad61ceac7213b7982f952a54 9f6 dd1502.txt
+at1503404d db sn 0684f43014632c2759158ad74136a2c30c12a6142ec85b82ade327249e3dd134 55f dd1501.txt
+at15034050 db sn a30fa4e19c9ba2c49bbac4118a1426df7dcc4794bb939c066d364e493420eeb4 3138 dd1500.txt
+at15034054 db sn 37f2ea1bd6a16c339b539e975e8c4ecbf561c46196ca38817ee75a8e04ba9c40 1535 dd14ff.txt
+at15034184 db
+at15034193 db die fahrt mit diesem kaefer
+at150341a3 db die fahrt mit diesem kaefer war sch so was wie mein huisClos
+at150341bc db tags zuvors die kaefer doku
+at150341ca db WolfsBurg
+at150341cd db Wolfs
+at150341d3 db WolfsSchanze
+at150341e5 db SINGULARITY
+at150341f8 db RH
+at150341ff db SEETHALER
+at1503420c db RDH
+at1503421d db life
+at15034221 db lifeAct
+at15034225 db LifeAct
+at15034244 db Luther
+at15034248 db LutherCic
+at15034260 db LutherCic im beetle
+at1503426b db LutherCic im beetle von MarkDrau
+at15034270 db zu
+at15034275 db zuSchnell
+at1503427b db zuNah
+at15034284 db bein
+at15034289 db beinkontakt
+at1503428e db beinkontaktmit
+at15034292 db beinkontaktmitgreta
+at150342a9 db
+at150342af db schluessel
+at150342b3 db schluesselszene
+at1503458f db
+at15034594 db schoene
+at15034598 db schoeneNase
+at150345af db concurrency
+at150345b7 db FETZEN
+at150345e6 db sn a30fa4e19c9ba2c49bbac4118a1426df7dcc4794bb939c066d364e493420eeb4 3138 dd1500.txt
+at150345f7 db 586
+at150345fb db UNCERTAINTY
+at15034606 db MUSTERUNG
+at15034619 db MEINEL
+at15034620 db MafiaMia
+at150347f0 db
+at150347f4 db apfel
+at150347f8 db apfelRing
+at150347fc db apfelRingFrai
+at150347fe db apfelRingFrau
+at15034804 db :1036
+at1503480c db ah 15034
+at1503484a db ls S..
+at1503484f db cat SnAbAy13.txt
+at1503488a db sm 6577b727a1d3a2cc762db197aee73b62637abbe09375e1544404342d21c93476 SnAbAy13.txt
+at150349b2 db cat SnDbAy14.txt
+at150349c4 db sm 3421282f507d141b118180ee9ea82a152717c18d990a3bde53844d217b86bbc8 SnDbAy14.txt
+at15034aa3 db
+at15034aa6 db bums
+at15034aad db bumsRico
+at15034bf0 db sm d3072122e1df5a2ee82433fd572e59cee8b96cf1e8542e8932b873305ac0f982 german-government-company-leaders.png
+at15034c02 db ls -l german-government-company-leaders.png
+at15034c14 db printf %x 507140
+at15034c1b db 7bd04~
+at15034c1e db 7bd04
+at15034c33 db sn d3072122e1df5a2ee82433fd572e59cee8b96cf1e8542e8932b873305ac0f982 7bd04 german-government-company-leaders.png
+at15034d34 db
+at15034d38 db rede
+at15034d3e db redeWend
+at15034d42 db redeWende
+at15034d44 db redeWend
+at15034d49 db redeWendung
+at15034d4e db redeWendLand
+at15034e04 db
+at15034e06 db zu.
+at15034e0e db
+at15034e10 db zu
+at15034e14 db zuHofe
+at15034ec5 db
+at15034ec7 db sz
+at15034ecb db szoska
+at15034edd db grep AdXxx.txt zoska
+at15034eea db grep zoska AdXxx.txt
+at15034f14 db grep UlS AdXxx.txt
+at15034f19 db atb7caf0b ab https://twitter.com/norazabel/status/1456165502502514690 via UlSt AnMe
+at15035399 db
+at1503539d db djinn
+at1503635c db Car
+at15036361 db CarMa
+at15036866 db
+at1503686d db stabibi
+at15036cf5 db
+at15036cfa db super
+at15036cfe db superMensch
+at15036d02 db superMenschHeit
+at15036d07 db SuperMenschHeit
+at1503b119 db
+at1503b121 db sur
+at1503b127 db surpirse
+at1503c625 db 238
+at1503c63b db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd14fe.txt
+at1503c649
+at1503c64b db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd14ff.txt
+at1503c71a
+at1503c731 db wasserfuhr.github.io/dd1500.txt
+at1503c73d db curl wasserfuhr.github.io/dd1500.txt
+at1503c74e db curl https://wasserfuhr.github.io/dd1500.txt
+at1503c77b db lets
+at1503c785 db lets goback to a stack
+at1503c78c
+at1503c78e db lets goback to a stack i dont manage
+at1503d937 db
+at1503d941 db GriBi
+at1503d946 db l GriBi
+at1503f9ac db
+at1503f9b2 db runter
+at1503f9ba db runterRueber
+at1503f9c0 db runterRueberHoch
+at1503f9c4
+at1503f9c6 db
+at1503f9de db :2315
+at1503f9e7 db ah 1503f
